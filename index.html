@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f5f4ef" />
+    <meta name="description" content="Mi Día: organizador personal" />
+    <title>Hoy · Mi Día</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/app.css" />
+  </head>
+  <body data-page="today">
+    <header>
+      <h1 id="hh">Mi Día</h1>
+      <span class="sp"></span><span class="pt" id="pt" aria-live="polite"></span
+      ><button
+        class="ib menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="main-nav"
+        aria-label="Abrir menú"
+      >
+        ☰
+      </button>
+    </header>
+    <section
+      class="carousel-shell"
+      id="carousel-shell"
+      aria-label="Portada personalizable"
+    >
+      <div class="cover-carousel" id="cover-carousel">
+        <img id="carousel-image" alt="Portada del espacio personal" />
+        <div class="carousel-shade"></div>
+        <div class="carousel-caption">
+          <span class="carousel-kicker">MI ESPACIO</span
+          ><strong id="carousel-caption">Un día a la vez.</strong>
+        </div>
+        <div class="carousel-controls">
+          <button id="carousel-prev" aria-label="Imagen anterior">‹</button
+          ><span id="carousel-dots"></span
+          ><button id="carousel-next" aria-label="Imagen siguiente">›</button>
+        </div>
+      </div>
+    </section>
+    <nav id="main-nav" aria-label="Navegación principal" hidden>
+      <a href="index.html">Hoy</a><a href="pages/activities.html">Actividades</a
+      ><a href="pages/agenda.html">Agenda</a
+      ><a href="pages/settings.html">Personalización</a
+      ><a href="pages/contact.html">Desarrollador</a>
+    </nav>
+    <main id="app-main">
+      <section
+        class="pane on"
+        id="today"
+        aria-label="Lo que tengo que hacer hoy"
+      ></section>
+      <section class="pane" id="side" aria-label="Actividades"></section>
+      <section class="pane" id="ct" aria-label="Agenda">
+        <div class="tb" id="tb"></div>
+        <div id="vw"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="foot-copy">
+        <span class="foot-brand">Mi Día</span
+        ><span>Organizá tus actividades. Hacé espacio para lo importante.</span>
+      </div>
+      <div class="foot-links" id="creator-links">
+        <span id="contacto" class="contact-anchor"></span
+        ><span
+          >Creado por
+          <strong id="creator-name">Configurar creador</strong></span
+        ><a id="creator-web" href="#" hidden>Sitio web</a
+        ><a id="creator-instagram" href="#" hidden>Instagram</a
+        ><a id="creator-linkedin" href="#" hidden>LinkedIn</a>
+      </div>
+      <span>© <span id="footer-year"></span> Mi Día</span>
+    </footer>
+    <div id="mod"></div>
+    <script src="js/core.js"></script>
+    <script src="js/modules/features.js"></script>
+    <script src="js/modules/events.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+      document
+        .getElementById("open-settings")
+        ?.addEventListener("click", () => openCfg());
+    </script>
+  </body>
+</html>
